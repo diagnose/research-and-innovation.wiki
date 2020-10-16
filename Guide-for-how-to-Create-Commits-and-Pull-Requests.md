@@ -2,7 +2,7 @@
 
 ### 2. Make your changes to the new branch
 
-### 3. After changes are made select the "Changes" option from the Team Explore
+### 3. After changes are made select the "Changes" option from the Team Explorer
 
 * describe the changes you made and select the files that you want to change
 
